@@ -12,3 +12,6 @@ An application that alerts your phone whenever an application with this device i
 ## Configurations
 - `.env`: ENVs for the resultant Rust binary which will be executed (and alert the server)
 - `.env.development`: ENVs for scripts in `scripts/local`
+
+### TODO:
+okay i just found out that these docker images do not restart automatically on boot (i was told this and apparently its not true)

@@ -5,12 +5,7 @@ if [ ! -d ".git" ]; then
     exit 1
 fi
 
-# envs
-DOCKER_TAG="${DOCKER_TAG:-alert-the-server}"
-DOCKER_PORT="${DOCKER_PORT:-80}"
-SERVER_MESSAGE="${SERVER_MESSAGE:''}"
 
-tag="$DOCKER_TAG:latest"
-
-docker rm -f "$DOCKER_TAG" 2>/dev/null
-docker build -t "$tag" .
+IMAGE_TAG="$DEV_DOCKER_TAG:latest"
+docker rm -f "$DEV_DOCKER_TAG"
+docker build -t "$IMAGE_TAG" .
