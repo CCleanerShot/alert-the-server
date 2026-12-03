@@ -1,0 +1,7 @@
+/target
+.dockerignore
+.git
+.gitignore
+README.md
+rustfmt.toml
+/scripts/local
