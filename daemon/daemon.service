@@ -1,0 +1,12 @@
+[Unit]
+Description=Daemon for starting the Docker Image
+After=network-online.target
+Requires=docker.service
+
+[Service]
+Type=oneshot
+ExecStart=docker run -d --restart on-failure:3 --name "${DEV_DOCKER_TAG}" -p "${DEV_DOCKER_PORT}:${DEV_DOCKER_PORT}" "${DEV_DOCKER_TAG}:latest"
+EnvironmentFile=/etc/%p/env
+
+[Install]
+WantedBy=multi-user.target

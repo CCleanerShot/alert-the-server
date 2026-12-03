@@ -9,12 +9,6 @@ use alert_laptop_turned_on::env::load_env;
 use alert_laptop_turned_on::log::enums::LogLevel;
 use alert_laptop_turned_on::log::log;
 
-// TODO:
-// [ ]: attempt to load the configs from args
-// [ ]: for any remaining configs, attempt to load from ENV
-// [ ]: for any remaining configs, load defaults
-// [ ]: using configs, alert server and according perform actions
-
 fn error_exit_with_msg(err: Box<dyn Error>) -> () {
     log(LogLevel::ERR, &err.to_string());
     process::exit(1);
