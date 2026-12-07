@@ -1,3 +1,6 @@
+__pycache__
 /target
 .env
 .env.development
+!daemon/daemon.service
+daemon/*.service

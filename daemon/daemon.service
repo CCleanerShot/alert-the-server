@@ -5,8 +5,9 @@ Requires=docker.service
 
 [Service]
 Type=oneshot
-ExecStart=docker run -d --restart on-failure:3 --name "${DEV_DOCKER_TAG}" -p "${DEV_DOCKER_PORT}:${DEV_DOCKER_PORT}" "${DEV_DOCKER_TAG}:latest"
+ExecStart="/etc/%p/exec-start.sh"
 EnvironmentFile=/etc/%p/env
+LogNamespace=%p
 
 [Install]
 WantedBy=multi-user.target

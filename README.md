@@ -11,4 +11,4 @@ An application that alerts your phone whenever an application with this device i
 
 ## Configurations
 - `.env`: ENVs for the resultant Rust binary which will be executed (and alert the server)
-- `.env.development`: ENVs for scripts in `scripts/local`, and for the daemon
+- `.env.development`: ENVs for scripts in `scripts/`, and for the daemon
